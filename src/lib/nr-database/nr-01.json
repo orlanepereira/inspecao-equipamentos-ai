@@ -1,0 +1,236 @@
+[
+  {
+    "nr": "NR-01",
+    "item": "1.1",
+    "subitem": null,
+    "descricao": "Disposições gerais: esta NR estabelece as disposições gerais e o campo de aplicação das Normas Regulamentadoras de Segurança e Saúde no Trabalho."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.1.1",
+    "subitem": null,
+    "descricao": "As NRs aplicam-se a todos os empregadores e trabalhadores que possuam relação de emprego regida pela CLT, entidades ou empresas que admitam trabalhadores."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.2",
+    "subitem": null,
+    "descricao": "Objetivo: estabelecer as obrigações e responsabilidades dos empregadores e trabalhadores em SST, e promover a melhoria contínua das condições laborais."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.3",
+    "subitem": null,
+    "descricao": "Definições: conceitos fundamentais utilizados nas NRs, incluindo risco ocupacional, perigo, dano, trabalhador exposto, medida de prevenção e gestão de riscos."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.3.1",
+    "subitem": null,
+    "descricao": "Risco ocupacional: combinação da probabilidade de ocorrência de evento perigoso ou de exposição nociva e da severidade da lesão ou agravo causado ao trabalhador."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.3.2",
+    "subitem": null,
+    "descricao": "Perigo: fonte, situação ou ato com potencial de provocar lesões e doenças ao trabalhador, danos ao processo ou ao meio ambiente."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.4",
+    "subitem": null,
+    "descricao": "Deveres do empregador: cumprir e fazer cumprir as NRs, elaborar ordens de serviço, fornecer EPIs, informar trabalhadores sobre riscos e adotar medidas coletivas."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.4.1",
+    "subitem": "a",
+    "descricao": "Comunicar aos trabalhadores informações sobre riscos nos ambientes de trabalho e as medidas de prevenção adotadas no estabelecimento."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.4.1",
+    "subitem": "b",
+    "descricao": "Proporcionar treinamentos e capacitações a todos os trabalhadores conforme exigências das NRs específicas aplicáveis às atividades desenvolvidas."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.4.1",
+    "subitem": "c",
+    "descricao": "Adotar as medidas necessárias para eliminar, minimizar ou controlar os riscos ocupacionais identificados no Programa de Gerenciamento de Riscos (PGR)."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.4.1",
+    "subitem": "d",
+    "descricao": "Garantir que os trabalhadores conheçam os procedimentos de segurança e as medidas de emergência adotadas no local de trabalho."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.4.2",
+    "subitem": null,
+    "descricao": "Elaborar e manter atualizado o inventário de riscos, contemplando a identificação de perigos, avaliação dos riscos e definição das medidas de prevenção."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.5",
+    "subitem": null,
+    "descricao": "Deveres dos trabalhadores: cumprir disposições das NRs, colaborar com o empregador, usar EPIs, comunicar situações de risco e participar dos treinamentos."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.5.1",
+    "subitem": "a",
+    "descricao": "Comunicar imediatamente ao superior hierárquico qualquer situação de trabalho que considere capaz de representar risco à sua saúde ou segurança."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.5.1",
+    "subitem": "b",
+    "descricao": "Colaborar com o empregador na implementação das disposições constantes nas NRs, participando ativamente dos programas de SST."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.5.1",
+    "subitem": "c",
+    "descricao": "Utilizar os EPIs fornecidos pelo empregador de acordo com as instruções de uso, conservá-los e comunicar qualquer irregularidade ou defeito ao responsável."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6",
+    "subitem": null,
+    "descricao": "Gerenciamento de Riscos Ocupacionais (GRO): processo estruturado para identificar perigos, avaliar e controlar riscos ocupacionais nos ambientes de trabalho."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.1",
+    "subitem": null,
+    "descricao": "O GRO deve ser implementado por meio do Programa de Gerenciamento de Riscos (PGR), que contempla o inventário de riscos e o plano de ação."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.1.1",
+    "subitem": null,
+    "descricao": "O PGR deve ser elaborado por profissional legalmente habilitado em SST, ficando disponível para consulta de trabalhadores, CIPA, fiscalização e sindicatos."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.1.2",
+    "subitem": null,
+    "descricao": "O PGR deve ser revisado quando houver modificações nas condições de trabalho, na tecnologia ou nos processos produtivos, ou no mínimo a cada 2 anos."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.1.3",
+    "subitem": "a",
+    "descricao": "O inventário de riscos deve conter: identificação de perigos e riscos por local de trabalho e atividade, incluindo fontes, trajetórias e alvos."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.1.3",
+    "subitem": "b",
+    "descricao": "O inventário de riscos deve conter: avaliação dos riscos com base na probabilidade de ocorrência do dano e na severidade da consequência."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.1.3",
+    "subitem": "c",
+    "descricao": "O inventário de riscos deve conter: classificação dos riscos em aceitável, tolerável ou intolerável, definindo a prioridade de intervenção."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.1.4",
+    "subitem": null,
+    "descricao": "O plano de ação deve estabelecer medidas de prevenção para eliminar ou reduzir riscos intoleráveis e toleráveis, com prazos e responsáveis definidos."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.2",
+    "subitem": null,
+    "descricao": "As medidas de prevenção devem ser adotadas segundo a hierarquia: eliminação, substituição, controles de engenharia, medidas administrativas e EPIs."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.2.1",
+    "subitem": null,
+    "descricao": "Eliminação: supressão do perigo ou das condições que geram o risco, sendo a medida mais eficaz e de maior prioridade na hierarquia de controles."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.2.2",
+    "subitem": null,
+    "descricao": "Substituição: substituição de processos, operações, substâncias ou equipamentos perigosos por alternativas de menor risco ao trabalhador."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.2.3",
+    "subitem": null,
+    "descricao": "Controles de engenharia: isolamento de fontes de risco, ventilação, proteções coletivas e sistemas de controle que reduzam a exposição ao perigo."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.2.4",
+    "subitem": null,
+    "descricao": "Medidas administrativas: procedimentos, limitação de tempo de exposição, sinalização, treinamentos e demais medidas organizacionais de controle."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.6.2.5",
+    "subitem": null,
+    "descricao": "EPIs: equipamentos de proteção individual como último recurso ou de forma complementar, quando as medidas coletivas não forem suficientes."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.7",
+    "subitem": null,
+    "descricao": "Treinamentos: o empregador deve garantir capacitação adequada em SST, compatível com as atividades dos trabalhadores e os riscos a que estão expostos."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.7.1",
+    "subitem": null,
+    "descricao": "Os treinamentos devem ser realizados antes do início das atividades, sempre que houver mudanças e periodicamente, conforme exigência de cada NR."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.7.2",
+    "subitem": null,
+    "descricao": "Os treinamentos podem ser realizados de forma presencial, semipresencial ou a distância (EaD), respeitando os requisitos mínimos de carga horária de cada NR."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.7.3",
+    "subitem": null,
+    "descricao": "Deve ser mantido registro documentado dos treinamentos realizados, com nome, CPF, data, conteúdo, carga horária e assinatura dos participantes."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.8",
+    "subitem": null,
+    "descricao": "Comunicação com trabalhadores: o empregador deve comunicar aos trabalhadores os riscos identificados, as medidas adotadas e o resultado das avaliações."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.8.1",
+    "subitem": null,
+    "descricao": "A comunicação dos riscos deve ser realizada de forma clara e compreensível, utilizando linguagem acessível a todos os trabalhadores envolvidos."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.9",
+    "subitem": null,
+    "descricao": "Inspeção prévia: instalações que comportem até 50 trabalhadores e que utilizem tecnologias simples são isentas de inspeção prévia do MTE."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.9.1",
+    "subitem": null,
+    "descricao": "Embargo ou interdição: poderá ser decretado embargo de obra ou interdição de estabelecimento quando houver situação de grave e iminente risco ao trabalhador."
+  },
+  {
+    "nr": "NR-01",
+    "item": "1.10",
+    "subitem": null,
+    "descricao": "Multas e penalidades: o descumprimento das NRs sujeita o empregador às penalidades previstas na Consolidação das Leis do Trabalho (CLT), art. 201."
+  }
+]
